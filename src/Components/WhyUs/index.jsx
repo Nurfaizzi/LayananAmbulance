@@ -14,7 +14,7 @@ const WhyUs = () => {
   const [items] = useState([
     {
       service: "Pelayanan Terbaik",
-      images: card3,
+      images: card3123,
     },
     {
       service: "24 Hours Services",
