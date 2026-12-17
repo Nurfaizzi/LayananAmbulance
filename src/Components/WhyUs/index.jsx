@@ -13,7 +13,7 @@ const WhyUs = () => {
 
   const [items] = useState([
     {
-      service: "Pelayanan Terbaikku",
+      service: "Pelayannan Terbaikku",
       images: card1,
     },
     {
